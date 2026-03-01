@@ -1,0 +1,61 @@
+.history {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 160px;
+}
+
+.title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: hsl(var(--muted-foreground) / 1);
+  margin: 0 0 12px 0;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  //position: sticky;
+  //top: 0;
+  //background: hsl(var(--background) / 1);
+  //z-index: 10;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  width: 100%;
+}
+
+.button {
+  flex: 1;
+  padding: 8px 12px;
+  background: hsl(var(--background) / 1);
+  color: hsl(var(--foreground) / 1);
+  border: 1px solid hsl(var(--border) / 1);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  &:hover {
+    background: hsl(var(--muted) / 1);
+    border-color: hsl(var(--foreground) / 0.2);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+

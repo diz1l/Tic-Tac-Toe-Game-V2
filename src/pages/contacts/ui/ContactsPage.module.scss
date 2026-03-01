@@ -1,0 +1,99 @@
+.page {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  background-color: hsl(var(--background) / 1);
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: hsl(var(--foreground) / 1);
+  margin-bottom: 48px;
+  letter-spacing: -1px;
+}
+
+.card {
+  padding: 40px;
+  background: hsl(var(--background) / 1);
+  border: 1px solid hsl(var(--border) / 1);
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: hsl(var(--muted-foreground) / 1);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.value {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: hsl(var(--foreground) / 1);
+}
+
+.email {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: hsl(var(--primary) / 1);
+  text-decoration: none;
+  transition: all 0.15s ease;
+
+  &:hover {
+    color: hsl(var(--primary) / 0.8);
+    text-decoration: underline;
+  }
+}
+
+.footer {
+  font-size: 1rem;
+  color: hsl(var(--muted-foreground) / 1);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 40px 16px;
+  }
+
+  .title {
+    font-size: 2rem;
+    margin-bottom: 32px;
+  }
+
+  .card {
+    padding: 32px 24px;
+  }
+
+  .value,
+  .email {
+    font-size: 1.125rem;
+  }
+}
+

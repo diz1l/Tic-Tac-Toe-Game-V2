@@ -1,0 +1,101 @@
+.page {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: hsl(var(--background) / 1);
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: hsl(var(--foreground) / 1);
+  margin-bottom: 48px;
+  letter-spacing: -1px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: hsl(var(--foreground) / 1);
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: hsl(var(--muted-foreground) / 1);
+  margin: 0;
+}
+
+.techList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.techItem {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: hsl(var(--muted-foreground) / 1);
+  padding-left: 24px;
+  position: relative;
+
+  &::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: hsl(var(--primary) / 1);
+    font-weight: 600;
+  }
+
+  strong {
+    color: hsl(var(--foreground) / 1);
+    font-weight: 600;
+  }
+}
+
+.notice {
+  margin-top: 48px;
+  padding: 20px 24px;
+  background: hsl(var(--muted) / 0.5);
+  border-left: 4px solid hsl(var(--primary) / 1);
+  border-radius: 6px;
+}
+
+.noticeText {
+  font-size: 0.95rem;
+  color: hsl(var(--foreground) / 1);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 40px 16px;
+  }
+
+  .title {
+    font-size: 2rem;
+    margin-bottom: 32px;
+  }
+
+  .subtitle {
+    font-size: 1.25rem;
+  }
+}
+
